@@ -4,10 +4,9 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 Web Developer, Software Engineer
 -----------------------------------------------------------
 
-* 🌍  I'm based in Lima, Perú
+* 🌍  I'm based in Perú
 * ✉️  You can contact me at [jesus.antony11@gmail.com](mailto:jesus.antony11@gmail.com)
-* 🧠  I'm learning the MERN Stack, C#, Python
-* 🤝  I'm open to collaborating on Web Projects
+* 🧠  React, TypeScript, Next.js, Prisma ORM, PostgreSQL
 
 ### Skills
 
